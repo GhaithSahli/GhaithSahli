@@ -8,7 +8,7 @@ Second-year engineering student at INSAT in Tunis, in industrial computing and a
 ### Projects
 
 - **Open RC** (in progress): a modular radio controller that you set up on a website. STM32 and nRF24.
-- **Caravan** (in progress): a game.
+- **Caravan** (in progress): a medieval trading game made in Godot. Read people's faces, bluff and name your price, because a bigger debt waits at the end of every road.
 - **Facturi**: keeps track of your bills, reminds you about them and shows where your money goes.
 
 ### What I work with
